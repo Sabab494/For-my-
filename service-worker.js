@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "kuhu-birthday-v4";
+const CACHE_NAME = "kuhu-birthday-v5";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
