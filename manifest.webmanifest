@@ -2,9 +2,10 @@
 {
   "name": "For my Kuhu ❤️",
   "short_name": "My Kuhu ❤️",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
+ "start_url": "./",
+"scope": "./",
+"id": "./",
+"display": "standalone",
   "background_color": "#160b2b",
   "theme_color": "#160b2b",
  "icons": [
