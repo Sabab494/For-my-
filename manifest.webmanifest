@@ -29,4 +29,13 @@
     "purpose": "any"
   }
 ]
+,
+"screenshots": [
+  {
+    "src": "./Screenshot%202026-12-14%20004332.png",
+    "sizes": "1280x720",
+    "type": "image/png",
+    "form_factor": "wide"
+  }
+]
 }
