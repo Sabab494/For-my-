@@ -4,15 +4,14 @@ const CACHE_NAME = "kuhu-birthday-v1";
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll([
-        "./",
-        "./index.html",
-        "./kuhu-icon.svg"
-      ]);
-    })
-  );
-  self.skipWaiting();
-});
+     return cache.addAll([
+  "./",
+  "./index.html",
+  "./manifest.webmanifest",
+  "./kuhu-icon.svg",
+  "./kuhu-icon-192.png",
+  "./kuhu-icon-512.png"
+]);
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
